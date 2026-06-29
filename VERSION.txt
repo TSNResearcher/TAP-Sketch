@@ -1,0 +1,7 @@
+tap_sketch_omnetpp_public_tap_only
+- OMNeT++ 6.x compatible TAP-Sketch simulator
+- CEV-scale TSN topology and CT traffic generator
+- offline per-flow/per-sequence/per-hop schedule planning
+- switch forwarding according to planned departure times, with anomaly delay injection
+- TAP-Sketch timing-deviation statistics and flow-level anomaly reports
+- scenario, threshold, and memory sensitivity scripts

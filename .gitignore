@@ -1,0 +1,23 @@
+# OMNeT++ build outputs
+src/*_m.cc
+src/*_m.h
+src/Makefile
+src/Makefile.inc
+src/out/
+src/tapsketchsim
+src/tapsketchsim_dbg
+src/tapsketchsim.exe
+src/tapsketchsim_dbg.exe
+
+# Simulation outputs
+results/
+logs/
+*.sca
+*.vec
+*.vci
+*.elog
+
+# Local/editor files
+.DS_Store
+*.swp
+*.tmp
